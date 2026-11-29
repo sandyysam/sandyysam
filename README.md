@@ -1,6 +1,6 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Google+Sans+Code&pause=992&color=2D9ECF&width=435&lines=Hi%2C+hope+your+day+is+going+great!+%E2%98%BB" alt="Typing SVG" />
 
-## >_ Intoduction
+## >_ Introduction
 
 I'm Sandra, an MSc student in IT at the Faculty of Sciences in Novi Sad. I'm interested in both hardware and software, and I enjoy understanding and analyzing how different things work in depth. I'm always up for a good puzzle, a new idea, or a challenge.
 
