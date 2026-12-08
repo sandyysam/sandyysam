@@ -15,7 +15,6 @@ I'm open to new experiences and new knowledge.
 ## 🗠 GitHub stats
 
 <p>     
-  <img src="https://github-readme-stats.shion.dev/api?username=sandyysam&theme=shadow_blue&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
   <img src="https://streak-stats.demolab.com/?user=sandyysam&theme=shadow_blue&hide_border=true" alt="GitHub streak" />
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=sandyysam&theme=shadow_blue&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top     languages" />
 </p>
